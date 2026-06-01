@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Para ti</title>
+  <meta name="description" content="Una pagina hecha con mucho amor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Capa de petalos que caen (se llena con JS) -->
+  <div class="petals-bg" id="petalsBg" aria-hidden="true"></div>
+
+  <!-- Capa de flores decorativas (se llena con JS) -->
+  <div class="decor" id="decor" aria-hidden="true"></div>
+
+  <!-- ===================================================== -->
+  <!-- ===================================================== -->
+  <img class="ternurin tn1" src="ternurin1.png" alt="" aria-hidden="true" onerror="this.remove()">
+  <img class="ternurin tn2" src="ternurin2.png" alt="" aria-hidden="true" onerror="this.remove()">
+  <img class="ternurin tn3" src="ternurin3.png" alt="" aria-hidden="true" onerror="this.remove()">
+  <img class="ternurin tn4" src="ternurin4.png" alt="" aria-hidden="true" onerror="this.remove()">
+  <img class="ternurin tn5" src="ternurin5.png" alt="" aria-hidden="true" onerror="this.remove()">
+
+  <!-- HERO -->
+  <header class="hero">
+    <p class="eyebrow">una pagina hecha solo para ti</p>
+    <h1 class="hero-title">Para <span class="js-nombre nombre-glow">Majito de mi corazon</span></h1>
+    <p class="hero-love">Te amo <span class="typer" id="typer"></span><span class="cursor" aria-hidden="true">|</span></p>
+    <p class="hero-mini">(si, otra vez. me gusta repetirlo.)</p>
+    <a class="scroll-hint" href="#pregunta">baja, que hay sorpresas</a>
+  </header>
+
+  <main>
+
+    <!-- ¿Me amas? -->
+    <section id="pregunta" class="card q-card">
+      <h2>¿Me amas?</h2>
+      <p class="q-sub">contesta con la verdad (no hay respuesta incorrecta, bueno, casi)</p>
+      <div class="btn-row" id="btnRow">
+        <button id="btnSi" class="btn btn-si" type="button">Si, obvio</button>
+        <button id="btnNo" class="btn btn-no" type="button">No</button>
+      </div>
+      <p id="loveReveal" class="reveal hidden">Lo sabia. No tenias escapatoria. Yo tambien te amo: muchisimo, exageradamente y sin remedio.</p>
+    </section>
+
+    <!-- Razones -->
+    <section class="card reasons-card">
+      <h2>Razones por las que te amo</h2>
+      <p class="reason-count">Razon n.&deg; <span id="reasonNum">0</span></p>
+      <p class="reason-text" id="reasonText">Presiona el boton y te voy diciendo, una por una.</p>
+      <button id="btnReason" class="btn" type="button">Dame una razon</button>
+    </section>
+
+    <!-- Amor-o-metro (termometro) -->
+    <section class="card meter-card">
+      <h2>Amor-o-metro</h2>
+      <p class="meter-label">Nivel de amor que te tengo en este momento:</p>
+      <div class="thermo" id="thermo" aria-hidden="true">
+        <div class="thermo-tube">
+          <div class="thermo-fill" id="thermoFill"></div>
+        </div>
+        <div class="thermo-bulb"></div>
+      </div>
+      <p class="meter-num" id="meterNum">0&deg;</p>
+      <p class="meter-note" id="meterNote">&nbsp;</p>
+    </section>
+
+    <!-- Cartita -->
+    <section class="card letter-card">
+      <h2>Una cartita</h2>
+      <p class="letter-text" id="letterText"></p>
+    </section>
+
+    <!-- Certificado -->
+    <section class="card cert-card">
+      <div class="cert-inner">
+        <p class="cert-top">Certificado Oficial</p>
+        <div class="cert-line"></div>
+        <p class="cert-body">Por la presente, hago reconocer a <strong>mi Majito</strong> como la <strong>Novia Mas Hermosa, Graciosa, Inteligente y Perfecta del Mundo</strong>...</p>
+        <p class="cert-valid">Valido para siempre. No se aceptan devoluciones, cambios ni reembolsos.</p>
+        <div class="cert-foot">
+          <div class="cert-seal">100% real</div>
+          <p class="cert-sign">Firmado por tu novio,<br><span class="cert-sign-name">Allan</span></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-big">Te amo</p>
+    <p class="footer-note">Y si algun dia lo dudas, vuelve aqui: siempre va a decir lo mismo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
